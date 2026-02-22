@@ -48,7 +48,7 @@
     "eslint-plugin-prettier": "^5.0.0",
     "eslint-plugin-simple-import-sort": "^10.0.0",
     "eslint-plugin-unused-imports": "^3.0.0",
-    "glob": "^11.0.0",
+    "glob": "^12.0.0",
     "jest-websocket-mock": "^2.4.0",
     "jsdom": "^25.0.1",
     "nodemon": "^3.1.0",
@@ -58,7 +58,7 @@
     "tsc-alias": "^1.8.8",
     "tslib": "^2.6.0",
     "typescript": "^5.1.6",
-    "vitest": "^2.1.2"
+    "vitest": "^2.1.9"
   },
   "size-limit": [
     {
